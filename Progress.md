@@ -2,7 +2,7 @@ Welcome to the Recipe-Program wiki!
 Current Status: In Progress
 
 Finished Parts:
--Add a Recipe 
+Add a Recipe 
 * Insert major recipe information
 *  Insert the ingredients
 *  Insert the steps
